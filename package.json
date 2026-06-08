@@ -1,0 +1,19 @@
+{
+  "name": "support-agent-lab",
+  "version": "0.1.0",
+  "description": "Tool-using customer support agent with guardrails, approval, and evaluation",
+  "type": "module",
+  "scripts": {
+    "start": "node src/server.js",
+    "demo": "node src/cli.js",
+    "eval": "node scripts/run-eval.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "fastify": "^5.0.0"
+  }
+}
