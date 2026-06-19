@@ -1,0 +1,23 @@
+[
+  {
+    "order_id": "O-2001",
+    "customer_id": "C-1001",
+    "status": "shipped",
+    "amount": 120.5,
+    "delivered_at": "2026-07-20T10:00:00Z"
+  },
+  {
+    "order_id": "O-2002",
+    "customer_id": "C-1002",
+    "status": "delivered",
+    "amount": 320,
+    "delivered_at": "2026-08-01T09:00:00Z"
+  },
+  {
+    "order_id": "O-2003",
+    "customer_id": "C-1003",
+    "status": "delivered",
+    "amount": 89.9,
+    "delivered_at": "2026-05-15T12:00:00Z"
+  }
+]
